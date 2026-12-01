@@ -1,3 +1,4 @@
+# (c) LUNAR-ORBITER 2026
 """Tests for the translation tables.
 
 Language normalization and reference tabs.

@@ -1,3 +1,4 @@
+# (c) LUNAR-ORBITER 2026
 """Tests for loading and validating config.json."""
 
 import json

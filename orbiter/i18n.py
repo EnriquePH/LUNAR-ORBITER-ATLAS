@@ -1,3 +1,4 @@
+# (c) LUNAR-ORBITER 2026
 """Interface text in Spanish and English.
 
 ``t(lang, key, **params)`` returns the string for ``lang``, formatted

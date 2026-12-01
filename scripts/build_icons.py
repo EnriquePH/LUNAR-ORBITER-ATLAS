@@ -1,3 +1,4 @@
+# (c) LUNAR-ORBITER 2026
 """Build the app and site icons from the brand images in ``assets/``.
 
 Sources (kept at full size, edited by hand):

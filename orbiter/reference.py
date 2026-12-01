@@ -1,3 +1,4 @@
+# (c) LUNAR-ORBITER 2026
 """Reference tabs: facts about the Moon and the Lunar Orbiter program.
 
 The text summarises two Wikipedia articles in Spanish and English, so it

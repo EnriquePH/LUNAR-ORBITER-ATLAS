@@ -1,3 +1,4 @@
+# (c) LUNAR-ORBITER 2026
 """Local Dash app showing Lunar Orbiter frames on a 3D lunar globe."""
 
 from __future__ import annotations

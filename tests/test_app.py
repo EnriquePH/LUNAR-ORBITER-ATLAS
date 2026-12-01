@@ -1,3 +1,4 @@
+# (c) LUNAR-ORBITER 2026
 """Tests for the Dash callbacks and page builders.
 
 Called directly with fakes.

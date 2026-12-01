@@ -1,3 +1,4 @@
+// (c) LUNAR-ORBITER 2026
 // Language switch for the project page: ?lang= wins, then the saved
 // choice, then the browser language. Storage may be unavailable, so it
 // is guarded.

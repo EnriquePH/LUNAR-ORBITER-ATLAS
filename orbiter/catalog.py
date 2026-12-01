@@ -1,3 +1,4 @@
+# (c) LUNAR-ORBITER 2026
 """Background loading of every frame in a mission.
 
 With an on-disk cache.

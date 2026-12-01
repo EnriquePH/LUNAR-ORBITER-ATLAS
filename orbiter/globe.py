@@ -1,3 +1,4 @@
+# (c) LUNAR-ORBITER 2026
 """Plotly figure for the lunar globe.
 
 Base sphere, frame tiles and selection.

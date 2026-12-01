@@ -1,3 +1,4 @@
+# (c) LUNAR-ORBITER 2026
 PYTHON := .venv/bin/python
 SITE_PORT := 9202
 # Missions for `make download`, e.g. make download MISSIONS="1 4" (default: all).

@@ -1,3 +1,4 @@
+# (c) LUNAR-ORBITER 2026
 """Tests for the frame cache.
 
 The background mission loader and the CLI.

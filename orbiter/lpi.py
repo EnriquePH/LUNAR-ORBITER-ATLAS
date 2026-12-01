@@ -1,3 +1,4 @@
+# (c) LUNAR-ORBITER 2026
 """Client and parser for the LPI Lunar Orbiter Photo Gallery.
 
 Units used throughout: latitudes, longitudes and angles in degrees (east

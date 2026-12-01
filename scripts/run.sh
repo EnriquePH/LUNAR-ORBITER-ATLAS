@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# (c) LUNAR-ORBITER 2026
 # Start the Lunar Orbiter viewer on the host and port set in config.json.
 #
 # Usage: scripts/run.sh          stop an earlier viewer on the port, then start

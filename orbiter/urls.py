@@ -1,3 +1,4 @@
+# (c) LUNAR-ORBITER 2026
 """URLs of the LPI Lunar Orbiter Photo Gallery.
 
 These helpers only build URLs; they do not validate identifiers or check

@@ -1,3 +1,4 @@
+# (c) LUNAR-ORBITER 2026
 """Tests for the CSV and GeoJSON exports of a mission's frames."""
 
 import csv

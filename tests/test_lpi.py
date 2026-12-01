@@ -1,3 +1,4 @@
+# (c) LUNAR-ORBITER 2026
 """Tests for the LPI client and parser.
 
 With HTTP calls replaced by fakes.

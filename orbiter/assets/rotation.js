@@ -1,3 +1,4 @@
+// (c) LUNAR-ORBITER 2026
 // Keep the globe controllable up close.
 //
 // Plotly turns a drag into a fixed angle per pixel and a wheel step

@@ -1,3 +1,4 @@
+# (c) LUNAR-ORBITER 2026
 """Tests for the globe figure.
 
 The coordinate helpers and frame projection.

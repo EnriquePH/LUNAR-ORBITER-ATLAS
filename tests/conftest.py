@@ -1,3 +1,4 @@
+# (c) LUNAR-ORBITER 2026
 """Shared pytest fixtures: keep the LPI caches empty between tests."""
 
 import pytest

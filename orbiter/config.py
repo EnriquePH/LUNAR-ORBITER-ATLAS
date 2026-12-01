@@ -1,3 +1,4 @@
+# (c) LUNAR-ORBITER 2026
 """App settings read from ``config.json`` (or ``$ORBITER_CONFIG``).
 
 Example ``config.json``::
