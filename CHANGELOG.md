@@ -7,6 +7,8 @@ All notable changes to Lunar Orbiter Atlas are listed here. Versions follow
 
 ### Changed
 
+- The README shows four badges (CI, Python, licence, project page).
+
 - Code at 79 columns (PEP 8), comments and docstrings at 72; JavaScript,
   CSS and HTML formatted with Prettier at 79. No change in behaviour.
 

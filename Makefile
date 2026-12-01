@@ -1,14 +1,17 @@
 # (c) LUNAR-ORBITER 2026
 PYTHON := .venv/bin/python
 SITE_PORT := 9202
-# Missions for `make download`, e.g. make download MISSIONS="1 4" (default: all).
+# Missions for `make download`, e.g. make download MISSIONS="1 4"
+# (default: all).
 MISSIONS :=
 MARKDOWN := README.md CHANGELOG.md
 
-.PHONY: help install run stop download test lint lint-md format check icons site clean
+.PHONY: help install run stop download test lint lint-md format check \
+	icons site clean
 
 help:  ## List the available targets
-	@grep -E '^[a-z-]+:.*## ' $(MAKEFILE_LIST) | awk 'BEGIN {FS = ":.*## "} {printf "  %-10s %s\n", $$1, $$2}'
+	@grep -E '^[a-z-]+:.*## ' $(MAKEFILE_LIST) | \
+		awk 'BEGIN {FS = ":.*## "} {printf "  %-10s %s\n", $$1, $$2}'
 
 .venv:
 	python3 -m venv .venv

@@ -27,6 +27,7 @@ FRAME_PAGE = """
 
 # Mirrors the layout of the live LPI frame table, including the &nbsp;
 # spacing.
+# check-widths: off (a copy of the live page, kept as it is)
 FULL_FRAME_PAGE = """
 <table><tr><td>
 Mission: Lunar Orbiter 1<br>
@@ -42,6 +43,7 @@ Hi Resolution Plates(s):<br>
 &nbsp; 1041_med <a href="../images/preview/1041_med.jpg">Preview JPG</a>
 </td></tr></table>
 """
+# check-widths: on
 
 MISSION_PAGE = """
 <a href="../">Gallery</a>

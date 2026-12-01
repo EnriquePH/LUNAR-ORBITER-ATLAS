@@ -1,14 +1,9 @@
 # Lunar Orbiter Atlas
 
 [![CI](https://github.com/EnriquePH/LUNAR-ORBITER-ATLAS/actions/workflows/ci.yml/badge.svg)](https://github.com/EnriquePH/LUNAR-ORBITER-ATLAS/actions/workflows/ci.yml)
-[![Pages](https://github.com/EnriquePH/LUNAR-ORBITER-ATLAS/actions/workflows/pages.yml/badge.svg)](https://github.com/EnriquePH/LUNAR-ORBITER-ATLAS/actions/workflows/pages.yml)
-[![Project
-page](https://img.shields.io/badge/project%20page-GitHub%20Pages-ff7547)](https://enriqueph.github.io/LUNAR-ORBITER-ATLAS/)
-[![Python
-3.10+](https://img.shields.io/badge/python-3.10%2B-3776ab)](pyproject.toml)
-[![Dash](https://img.shields.io/badge/built%20with-Dash%20%2B%20Plotly-3f4f75)](https://dash.plotly.com/)
-[![Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
-[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![Python](https://img.shields.io/badge/python-3.10%2B-blue)](pyproject.toml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![Documentation](https://img.shields.io/badge/docs-GitHub%20Pages-blue)](https://enriqueph.github.io/LUNAR-ORBITER-ATLAS/)
 
 A local web app for exploring the photographs of NASA's Lunar Orbiter missions
 (1966–1967) on an interactive 3D Moon. Images and metadata come from the [Lunar
