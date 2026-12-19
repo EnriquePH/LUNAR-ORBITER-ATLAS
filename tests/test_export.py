@@ -1,4 +1,5 @@
-# (c) LUNAR-ORBITER 2026
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 ENERGYCODE
 """Tests for the CSV and GeoJSON exports of a mission's frames."""
 
 import csv

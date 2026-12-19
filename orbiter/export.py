@@ -1,4 +1,5 @@
-# (c) LUNAR-ORBITER 2026
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 ENERGYCODE
 """Export a mission's frames: metadata as CSV and footprints as GeoJSON.
 
 Both exports cover the frames loaded on the globe. Coordinates are

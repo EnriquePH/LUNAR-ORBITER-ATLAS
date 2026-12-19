@@ -1,4 +1,5 @@
-# (c) LUNAR-ORBITER 2026
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 ENERGYCODE
 """App settings read from ``config.json`` (or ``$ORBITER_CONFIG``).
 
 Example ``config.json``::

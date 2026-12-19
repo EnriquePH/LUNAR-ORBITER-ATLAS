@@ -1,4 +1,5 @@
-# (c) LUNAR-ORBITER 2026
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 ENERGYCODE
 """Background loading of every frame in a mission.
 
 With an on-disk cache.

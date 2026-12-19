@@ -1,4 +1,5 @@
-# (c) LUNAR-ORBITER 2026
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 ENERGYCODE
 PYTHON := .venv/bin/python
 SITE_PORT := 9202
 # Missions for `make download`, e.g. make download MISSIONS="1 4"
@@ -32,9 +33,10 @@ download:  ## Pre-fill the photo cache in data/lpi (MISSIONS="1 4" to limit)
 test:  ## Run the test suite
 	$(PYTHON) -m pytest
 
-lint:  ## Check code style with Ruff
+lint:  ## Check code style with Ruff, and REUSE 3.3 compliance
 	$(PYTHON) -m ruff check .
 	$(PYTHON) -m ruff format --check .
+	uvx reuse lint -q
 
 lint-md:  ## Lint the Markdown files (needs uv; line length not checked)
 	uvx pymarkdownlnt --disable-rules md013 scan $(MARKDOWN)

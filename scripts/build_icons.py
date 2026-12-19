@@ -1,4 +1,5 @@
-# (c) LUNAR-ORBITER 2026
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 ENERGYCODE
 """Build the app and site icons from the brand images in ``assets/``.
 
 Sources (kept at full size, edited by hand):

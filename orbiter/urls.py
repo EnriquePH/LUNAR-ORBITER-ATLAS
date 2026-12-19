@@ -1,4 +1,5 @@
-# (c) LUNAR-ORBITER 2026
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 ENERGYCODE
 """URLs of the LPI Lunar Orbiter Photo Gallery.
 
 These helpers only build URLs; they do not validate identifiers or check

@@ -1,4 +1,5 @@
-// (c) LUNAR-ORBITER 2026
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 ENERGYCODE
 // Keep the globe controllable up close.
 //
 // Plotly turns a drag into a fixed angle per pixel and a wheel step

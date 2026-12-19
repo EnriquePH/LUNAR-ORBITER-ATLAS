@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
-# (c) LUNAR-ORBITER 2026
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 ENERGYCODE
 # Start the Lunar Orbiter viewer on the host and port set in config.json.
 #
 # Usage: scripts/run.sh          stop an earlier viewer on the port, then start

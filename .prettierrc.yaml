@@ -1,2 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 ENERGYCODE
+
 # Prettier: JavaScript, CSS and HTML at 79 columns
 printWidth: 79

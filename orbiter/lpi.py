@@ -1,4 +1,5 @@
-# (c) LUNAR-ORBITER 2026
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 ENERGYCODE
 """Client and parser for the LPI Lunar Orbiter Photo Gallery.
 
 Units used throughout: latitudes, longitudes and angles in degrees (east

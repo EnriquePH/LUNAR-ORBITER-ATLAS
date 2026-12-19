@@ -1,4 +1,5 @@
-# (c) LUNAR-ORBITER 2026
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 ENERGYCODE
 """Local Dash app showing Lunar Orbiter frames on a 3D lunar globe."""
 
 from __future__ import annotations

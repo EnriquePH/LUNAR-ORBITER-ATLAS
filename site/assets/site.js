@@ -1,4 +1,5 @@
-// (c) LUNAR-ORBITER 2026
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 ENERGYCODE
 // Language switch for the project page: ?lang= wins, then the saved
 // choice, then the browser language. Storage may be unavailable, so it
 // is guarded.

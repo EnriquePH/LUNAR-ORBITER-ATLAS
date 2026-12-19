@@ -1,4 +1,6 @@
-# (c) LUNAR-ORBITER 2026
+# SPDX-License-Identifier: MIT AND CC-BY-SA-4.0
+# Copyright (c) 2026 ENERGYCODE
+# SPDX-FileCopyrightText: Wikipedia contributors (the text of CONTENT)
 """Reference tabs: facts about the Moon and the Lunar Orbiter program.
 
 The text summarises two Wikipedia articles in Spanish and English, so it

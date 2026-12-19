@@ -1,4 +1,5 @@
-# (c) LUNAR-ORBITER 2026
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 ENERGYCODE
 """Interface text in Spanish and English.
 
 ``t(lang, key, **params)`` returns the string for ``lang``, formatted
