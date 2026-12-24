@@ -56,3 +56,7 @@ site:  ## Serve the GitHub Pages site locally on http://127.0.0.1:9202/
 clean:  ## Remove tool caches (keeps data/ and draft/)
 	rm -rf .pytest_cache .ruff_cache build *.egg-info
 	find . -path ./.venv -prune -o -type d -name __pycache__ -exec rm -rf {} +
+
+.PHONY: version
+version:  ## Print the version of the package
+	@sed -n '/^version *= */{s///;s/"//g;p;q}' pyproject.toml

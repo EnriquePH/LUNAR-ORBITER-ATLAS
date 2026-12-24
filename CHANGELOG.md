@@ -7,6 +7,7 @@ All notable changes to Lunar Orbiter Atlas are listed here. Versions follow
 
 ### Changed
 
+- `make version` prints the version.
 - REUSE 3.3: SPDX headers (MIT, ENERGYCODE) in every source file,
   `REUSE.toml` for the rest, and `reuse lint` in `make lint`.
   `orbiter/reference.py` is MIT AND CC-BY-SA-4.0: its text summarises
